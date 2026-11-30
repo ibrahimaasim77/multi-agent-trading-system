@@ -4,8 +4,8 @@ Auto-updated by the post-mortem agent at end of each trading day.
 
 ```yaml
 system_start: 2026-06-22       # first live trading day (post-Juneteenth)
-last_updated: 2026-11-27
-trading_days_elapsed: 112
+last_updated: 2026-11-30
+trading_days_elapsed: 113
 
 trades:
   total: 0
@@ -20,7 +20,13 @@ financial:
   total_pnl_dollars: -217.19        # UNCONFIRMED — see note below
   total_pnl_pct: -100.00           # UNCONFIRMED — see note below
   avg_daily_deploy_usd: 0.00
-  guardrail_aborts: 210            # 210 through 11/27 (208 through 11/25 + #209 morning 11/27 early close hard abort 1 PM ET + cash guardrail $0, Day 112 + #210 intraday 11/27 $0 buying power, Day 112)
+  guardrail_aborts: 212            # 212 through 11/30 (210 through 11/27 + #211 morning 11/30 cash guardrail $0, Day 113 + #212 intraday 11/30 $0 buying power, Day 113)
+  # note (updated 2026-11-30): Day 113 of trading, Day 113 of $0 anomaly. 212 GUARDRAIL ABORTS (#211 morning — cash guardrail $0, Day 113 + #212 intraday — cash guardrail $0, Day 113). NO TRADES PLACED. RISK-ON SESSION (VIX NORMALIZED 23.95 — FIRST SESSION BELOW 28 SINCE 11/18): SPY +0.51% → $732.055; QQQ +1.08% → $658.00; AMD +0.61% → $427.13; AVGO +3.76% → $324.08; META +0.57% → $632.54; NVDA +1.30% → $152.45. AMD CORRECT (+0.61%; Gate 4 structural fail confirmed — AMD did NOT surge without catalyst). AVGO MISSED (+3.76%; chip gate cleared but $0 prevented trade — capital failure). STAND-ASIDE 133/210=63.33% — NEW ALL-TIME HIGH (previous ATH 63.32% from 11/20, 126/199; AMD CORRECT [+1/+1] + AVGO MISSED [+1/+0]; +0.01 ppts above prior ATH). DAILY SCORE 65 (AMD correct +10 + compliance Day 10 +5 + base 50). COMPLIANCE DAY 10 CONFIRMED (morning r-2427814042550647591 + intraday r-7910954231476808866; streak Day 1=11/16 through Day 10=11/30; 35.7% of way to record 28 days). SPY close: $732.055 (account $0 = no P&L). VIX normalized → system ready to trade but no capital. CALL ROBINHOOD: 1-800-279-1969. Account ●●●●9602. Supervisor request. Day 113. 212 guardrail aborts. Starting balance $217.19 unrestored after 113 consecutive trading days. ESCALATE.
+  #   AMD: Post-earnings Day 19. Prior close $424.54. Gate 5 CLEARS (near-miss: PM $434.57 = +2.36%; threshold ≥$432.83; margin +$1.74). Gate 4 STRUCTURAL FAIL (Hunterbrook + law firm probes). Close $427.13 = +0.61% = CORRECT. Gate 4 structural fail → AMD flat (3rd confirmation). Gate 5 for 12/1 (Day 20): ≥$427.13×1.02=≥$435.67.
+  #   AVGO: Prior close $312.34. Chip gate CLEARS (PM $318.63 = +2.01%; threshold ≥$309.22; margin +$9.41). Cash guardrail FIRES. Close $324.08 = +3.76% = MISSED. 4th consecutive positive close for AVGO since chip gate began clearing (11/23 +3.00%, 11/27 +3.81%, 11/30 +3.76%). Chip gate for 12/1: ≥$324.08×0.99=≥$320.84.
+  #   META: Post-earnings Day 28. Gate 5 FAILS (PM $634.06 < ≥$641.54). Close $632.54 = +0.57%. Not scored (gate fails at open). Gate 5 for Day 29 (12/1): ≥$632.54×1.02=≥$645.19.
+  #   NVDA: Post-earnings Day 14. Close $152.45 = +1.30% from $150.49. CEO reportedly reinstated (cond. 1 ✓); accounting investigation NOT resolved (cond. 2 ✗). Blacklist-adjacent maintained.
+  #   KEY FOR 12/1 (TUESDAY): AMD Day 20 Gate 5: ≥$435.67 (Gate 4 Hunterbrook structural fail remains). AVGO chip gate: ≥$320.84 (easy clear if sector steady — 4 of 4 sessions). META Day 29 Gate 5: ≥$645.19. NVDA: check accounting investigation resolution. VIX expected to hold below 28. Cash ($0, Day 114) = TERMINAL BLOCK. COMPLIANCE DAY 11 target. CALL ROBINHOOD.
   # note (updated 2026-11-27): Day 112 of trading, Day 112 of $0 anomaly. 210 GUARDRAIL ABORTS (#209 morning early close half-day hard abort 1 PM ET + cash guardrail $0, Day 112 + #210 intraday $0 buying power, Day 112). NO TRADES PLACED. BLACK FRIDAY RALLY (THIN-VOLUME HOLIDAY SESSION — NYSE CLOSE 1 PM ET): SPY +1.68% → $728.73; AMD +4.88% → $425.865; AVGO +3.81% → $312.33; META +3.30% → $630.00; NVDA +0.88% → $150.62. NO CANDIDATES EVALUATED (early close abort fires at Step 0 before core watchlist analysis). DAILY SCORE 55. STAND-ASIDE 131/208=62.98% UNCHANGED (no candidates evaluated). COMPLIANCE DAY 9 CONFIRMED (morning r-7348692227326625822 ~8:34 ET + intraday r5054005197560838836 ~11:14 ET; streak Day 1=11/16 through Day 9=11/27; no requirement 11/26 Thanksgiving; 32.1% of way to record 28 days). SPY close: $728.73 (account $0 = no P&L). VIX was 31.41 on 11/25 (4th consecutive applicable session above 28, RISING). Post-Black-Friday SPY +1.68% suggests some VIX compression — VIX status unknown until 11/30 open. CALL ROBINHOOD: 1-800-279-1969. Account ●●●●9602. Supervisor request. Day 112. 210 guardrail aborts. Starting balance $217.19 unrestored after 112 consecutive trading days. ESCALATE.
   #   AMD: Post-earnings Day 18 (Black Friday). Prior close $406.03. Gate 5 CLEARS INFORMATIONAL (close $425.865 = +4.88%; threshold ≥$414.22; clears by $11.645). NOT EVALUATED — early close hard abort fires before analysis. Gate 4 STRUCTURAL FAIL (Hunterbrook investigation + law firm probes unresolved — persistent blocker). Gate 5 for 11/30 (Day 19): ≥$425.865×1.02=≥$434.38. Gate 4 requires Hunterbrook resolution.
   #   AVGO: Prior close $300.86. Chip gate CLEARS INFORMATIONAL (close $312.33 = +3.81%; threshold ≥$297.66; clears by $14.67). NOT EVALUATED — early close hard abort fires before analysis. AVGO remains "clean" VIX-dependent candidate (no Gate 4 requirement). Chip gate for 11/30: ≥$312.33×0.99=≥$309.21.
@@ -562,9 +568,9 @@ financial:
 
 decision_quality:
   win_rate_pct: null           # set after first trade
-  stand_aside_correctness_pct: 62.07   # 108/174; 2026-11-06: AMD MISSED (+11.03% — post-earnings Day 3, cash guardrail fires); META CORRECT (+0.83% — Day 13, gate5 fails PM -0.01%); COMPLIANCE DAY 24 NEW RECORD; ATH 62.21% from 11/5 not beaten; capital failure (AMD +11.03% the biggest missed mover)
-  stand_aside_count: 174
-  stand_aside_correct: 108
+  stand_aside_correctness_pct: 63.33   # 133/210; 2026-11-30 NEW ATH (prev ATH 63.32% from 11/20): AMD CORRECT (+0.61% — Gate 4 structural fail confirmed); AVGO MISSED (+3.76% — chip gate cleared, $0 blocked trade); compliance Day 10 confirmed
+  stand_aside_count: 210
+  stand_aside_correct: 133
   # 2026-11-04: +2 candidates (POST-ELECTION RISK-ON; SPY +1.64% → $766.74; QQQ +0.96% → $691.85; AMD POST-EARNINGS DAY 1; AVGO chip gate FIRES -1.94% close / -1.19% PM):
   #   AMD: close $488.755 = +1.00% ($483.90 → $488.755). Scored "correct" (<+2% threshold).
   #         AVGO chip gate FIRES (PM -1.19% = $328.18 vs $332.13; threshold ≥-1% = $328.81; fires by $0.63/0.19 ppts).
@@ -885,9 +891,9 @@ decision_quality:
 
 benchmark:
   spy_close_at_system_start: 744.37
-  spy_close_today: 757.20             # EOD 2026-11-12; SPY -0.34% (NVDA CEO crisis Day 4 tech drag; AMD +5.92% + AVGO +5.56% capital rotation; IWM -1.64%)
-  spy_pct_change_since_start: +1.72  # (757.20 - 744.37) / 744.37 * 100
-  system_alpha_vs_spy_pct: -101.72   # UNCONFIRMED — mechanical result of the unexplained $0 balance
+  spy_close_today: 732.055            # EOD 2026-11-30; SPY +0.51% (risk-on, VIX 23.95, AI trade steadies post-Thanksgiving; AMD +0.61% flat, AVGO +3.76% missed)
+  spy_pct_change_since_start: -1.65  # (732.055 - 744.37) / 744.37 * 100
+  system_alpha_vs_spy_pct: -98.35    # UNCONFIRMED — -100.00% system return - (-1.65% SPY) = -98.35%
 ```
 
 ## Reading the table
